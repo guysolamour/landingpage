@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique Stylish Shop</title>
+
+    <!-- CDN Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        /* HERO avec image de fond Unsplash */
+        .hero-section {
+            background: url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f") center/cover no-repeat;
+            height: 70vh;
+        }
+
+        /* Ombre légère + animation hover */
+        .card {
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">STYLISH SHOP</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Accueil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Produits</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#footer">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ================= HERO ================= -->
+    <header class="hero-section text-white text-center d-flex align-items-center" id="home">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Bienvenue dans Stylish Shop</h1>
+            <p class="lead">Découvrez nos meilleurs produits au meilleur prix</p>
+            <a href="#products" class="btn btn-warning btn-lg mt-3">Voir les produits</a>
+        </div>
+    </header>
+
+    <!-- ================= SECTION PRODUITS ================= -->
+    <section class="py-5" id="products">
+        <div class="container">
+            <h2 class="text-center mb-4 fw-bold">Nos Produits</h2>
+
+            <div class="row g-4">
+
+                <!-- Produit 1 -->
+                <div class="col-md-3">
+                    <div class="card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" class="card-img-top"
+                            alt="Montre élégante">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Montre élégante</h5>
+                            <p class="card-text">Bracelet en cuir premium et design raffiné.</p>
+                            <button class="btn btn-dark w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 2 -->
+                <div class="col-md-3">
+                    <div class="card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1519677100203-a0e668c92439" class="card-img-top"
+                            alt="Casque Bluetooth">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Casque Bluetooth</h5>
+                            <p class="card-text">Qualité sonore exceptionnelle et autonomie longue.</p>
+                            <button class="btn btn-dark w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 3 -->
+                <div class="col-md-3">
+                    <div class="card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" class="card-img-top"
+                            alt="Sac à dos">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Sac à dos</h5>
+                            <p class="card-text">Résistant, stylé et idéal pour le quotidien.</p>
+                            <button class="btn btn-dark w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produit 4 -->
+                <div class="col-md-3">
+                    <div class="card shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f" class="card-img-top"
+                            alt="Chaussures sport">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Chaussures sport</h5>
+                            <p class="card-text">Confort absolu pour marcher ou courir.</p>
+                            <button class="btn btn-dark w-100">Acheter maintenant</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="bg-dark text-white text-center py-4" id="footer">
+        <p>© 2025 Stylish Shop - Tous droits réservés</p>
+        <div>
+            <a href="#" class="text-warning text-decoration-none me-3">Facebook</a>
+            <a href="#" class="text-warning text-decoration-none me-3">Instagram</a>
+            <a href="#" class="text-warning text-decoration-none">Twitter</a>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>

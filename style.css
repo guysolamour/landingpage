@@ -1,0 +1,137 @@
+/* ==========================================
+   Styles généraux
+========================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f3f3f3;
+}
+
+/* ==========================================
+   HEADER + NAVBAR
+========================================== */
+
+header {
+    background: url("https://images.unsplash.com/photo-1512436991641-6745cdb1723f") center/cover no-repeat;
+    height: 70vh;
+    position: relative;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+    color: #fff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    margin-top: 120px;
+    color: white;
+}
+
+.btn {
+    background: #ff6600;
+    padding: 10px 20px;
+    border: none;
+    color: white;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+/* ==========================================
+   SECTION PRODUITS
+========================================== */
+.products {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.product-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* ==========================================
+   FOOTER
+========================================== */
+
+footer {
+    background: #222;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+footer .socials a {
+    color: #ff6600;
+    text-decoration: none;
+}
+
+
+
+/* ==========================================
+   RESPONSIVE DESIGN (MOBILE)
+========================================== */
+
+@media (max-width: 768px) {
+
+    .product-container {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    header {
+        height: 60vh;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .product-container {
+        grid-template-columns: 1fr;
+    }
+
+    header {
+        height: 50vh;
+    }
+}
